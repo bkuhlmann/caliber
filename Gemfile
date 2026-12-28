@@ -13,7 +13,7 @@ group :quality do
 end
 
 group :development, :test do
-  gem "refinements", "~> 14.0"
+  gem "refinements", "~> 15.0"
 end
 
 group :development do
