@@ -7,7 +7,7 @@ source "https://rubygems.org"
 gemspec
 
 group :quality do
-  gem "git-lint", "~> 11.0"
+  gem "git-lint", "~> 12.0"
   gem "reek", "~> 6.6", require: false
   gem "simplecov", "~> 1.4", require: false
 end
