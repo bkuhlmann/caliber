@@ -8,7 +8,7 @@ gemspec
 
 group :quality do
   gem "git-lint", "~> 12.0"
-  gem "reek", "~> 6.6", require: false
+  gem "reek", "~> 6.7", require: false
   gem "simplecov", "~> 1.4", require: false
 end
 
